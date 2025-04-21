@@ -3,8 +3,6 @@
 
 # Welcome to the Meatloaf Wiki.
 
-_Although this Wiki is located here, current development activity is happening over in another repo called 'Meatloaf-specialty', which you can find here: https://github.com/idolpx/meatloaf-specialty. There are plans to have a tidy up sometime and everything will fall under one repo._
-
 Here you will find information on building and using one of the most exciting devices to be implemented on Commodore computers.  
 
 Meatloaf firmware features are ever changing and in heavy beta, but you WILL enjoy what's available.  
