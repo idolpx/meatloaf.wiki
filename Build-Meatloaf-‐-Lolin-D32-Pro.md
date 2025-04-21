@@ -23,17 +23,17 @@ The main ingredient this Meatloaf device is the LOLIN D32 PRO Board. Its feature
 * WiFi
 * A TFT port!
 
-![d32_pro_v2 0 0_1_16x16](https://github.com/idolpx/meatloaf/assets/15715523/62010422-6d4b-4775-aae2-7fe5a1f64d1f)
+![d32_pro_v2 0 0_1_16x16](assets/lolind32pro.jpg)
 
 Here's how you wire it up.
 
-<img width="660" alt="image" src="https://github.com/idolpx/meatloaf/assets/15715523/8d003b07-ce3d-423b-afc0-cf29d6cb197c">
+<img width="660" alt="image" src="assets/lolind32pro.wiring.png">
 
 The DIN connector shows the solder side. Most connectors have numbers on the pins. Look for those first. Use the wire from cat 5/6 cable and solder the ends to the DIN connector and to the Vias on the board. Dont forget the ground pin.
 
 Here is another view of the connector - this is looking into the pins from the outside:
 
-<img width="322" alt="Cable with dupont socket" src="https://github.com/idolpx/meatloaf/assets/19429471/01afa6c9-d57b-43ce-b710-f953fd89c431">
+<img width="322" alt="IEC Port" src="assets/iec.port.png.jpg">
 
 **If you don't fancy doing any soldering, you can lash up a cable for your Meatloaf as follows - you'll need:**
 
@@ -61,13 +61,13 @@ Here is another view of the connector - this is looking into the pins from the o
 
 Another variant is to prepare the half-Commodore cable as above and attach a 6-way female dupont connector to the bare wire end, to match the order that the wires need to connect to the ESP32. This looks neat, but does need a crimp tool and crimp connectors. Also, be aware that the pins used on the ESP32 board may change so the connector is no longer wired to match.
 
-<img width="322" alt="Cable with dupont socket" src="https://github.com/idolpx/meatloaf/assets/19429471/04d16b98-6ee7-46e7-bbc3-5729c6b9dabf">
+<img width="322" alt="Cable with dupont socket" src="assets/iec-pigtail.jpg">
 
 ## 3D Print A Case (optional)
 
 To keep your Meatloaf device safe and cool, 3d print this case. 
 
-![PXL_20231229_004836659_small](https://github.com/idolpx/meatloaf/assets/15715523/027d5d97-ac41-48c8-baed-e50ffa10d630)
+![PXL_20231229_004836659_small](assets/3dprintedcase.png)
 
 https://www.thingiverse.com/thing:6405289
 
@@ -75,7 +75,7 @@ https://www.thingiverse.com/thing:6405289
 
 To create the firmware for the device, you'll need Visual Studio Code (free) https://code.visualstudio.com/ and the Platform IO Plugin. You can add the plugin by searching for it after installing Visual Studio Code.
 
-![2024-01-13 23_05_47-PIO Home - meatloaf-specialty - Visual Studio Code](https://github.com/idolpx/meatloaf/assets/15715523/7b65460b-0761-4544-8a55-088b642b98ab)
+![2024-01-13 23_05_47-PIO Home - meatloaf-specialty - Visual Studio Code](assets/pio1.png)
 
 Next clone this meatloaf-special repository:
 
@@ -93,14 +93,14 @@ In case the page is down, here are the drivers:
 ### Configuring
 A vital step is configuring the parameters in the platform.ini file. Find the **platformio.ini.sample** file and copy it to **platformio.ini**. This is the file we're going to edit properly address the device and to enable some other features. Make sure "environment = lolin-d32-pro" is uncommented. Next make sure "flash_size = 16mb" is uncommented. Uncommenting means the semi colon (;) is not in front of the option. Optionally, you can add your wifi_ssid and wifi_pass to the file. These can be changed using the Commodore "Open" command (see the operation page) and will be persisted on the device between boots. Open the file in your favorite text editor or within the visual studio code text editor. Make or verify any changes and save the file. Platform IO will then perform some actions to prepare for compilation.
 
-![2024-01-14 01_01_21-platformio ini sample - Notepad](https://github.com/idolpx/meatloaf/assets/15715523/f027cf05-5725-4c3e-86ca-0cc48574b02c)
+![2024-01-14 01_01_21-platformio ini sample - Notepad](assets/pio2.png)
 
 
 Now, simply open the device under the Platform IO plug-in and select Upload. It will then build and upload the firmware to the device. Depending on if you're on Windows or Linux, it will take some time. If all goes well, you'll see a success message and the firmware will be installed on the device.
 
 Lastly, scroll down to the Platform section and select "Upload Filesystem Image".
 
-![2024-01-14 00_09_04-PIO Home - meatloaf-specialty - Visual Studio Code](https://github.com/idolpx/meatloaf/assets/15715523/2b870989-e35f-4bbe-ad3e-2eb6c932a204)
+![2024-01-14 00_09_04-PIO Home - meatloaf-specialty - Visual Studio Code](assets/pio3.png)
 
 #### Changing device ID
 

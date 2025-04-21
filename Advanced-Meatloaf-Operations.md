@@ -22,10 +22,10 @@ By utilizng device 16, you can make requests to external APIs and process the re
 
 Once connected to your network, you can send files from web sites to your Meatloaf device. Search in the extensions and plug-in repositories for you browser and install it. It's free!
 
-![chromestore](https://github.com/idolpx/meatloaf/assets/15715523/9e6c2718-7a83-4e6c-b38f-170ad6dd7812)
+![chromestore](assets/sendtomeatloaf.png)
 
 ### Load and Go
 From there, it's simple. Browse to your favorite locations that server any of the supported files, right click and select "Send To Meatloaf". After that, list to verify then load and run. Neat, huh?
 
-![sendtomeatloaf](https://github.com/idolpx/meatloaf/assets/15715523/6539792a-b181-4eaf-aae5-201c1d3cf8a1)
+![sendtomeatloaf](assets/send2meatloaf.2.png)
 

@@ -1,6 +1,9 @@
-![meatloaf logo](https://github.com/idolpx/meatloaf/blob/main/images/meatloaf.logo.png?raw=true)
+
+![meatloaf logo](assets/meatloaf.logo.png)
 
 # Welcome to the Meatloaf Wiki.
+
+_Although this Wiki is located here, current development activity is happening over in another repo called 'Meatloaf-specialty', which you can find here: https://github.com/idolpx/meatloaf-specialty. There are plans to have a tidy up sometime and everything will fall under one repo._
 
 Here you will find information on building and using one of the most exciting devices to be implemented on Commodore computers.  
 
