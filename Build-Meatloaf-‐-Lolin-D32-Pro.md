@@ -33,7 +33,7 @@ The DIN connector shows the solder side. Most connectors have numbers on the pin
 
 Here is another view of the connector - this is looking into the pins from the outside:
 
-<img width="322" alt="IEC Port" src="assets/iec.port.png.jpg">
+<img width="320" height="320" alt="image" src="https://github.com/user-attachments/assets/f9be2b11-3415-40c3-bf34-3a051d43a949" />
 
 **If you don't fancy doing any soldering, you can lash up a cable for your Meatloaf as follows - you'll need:**
 
