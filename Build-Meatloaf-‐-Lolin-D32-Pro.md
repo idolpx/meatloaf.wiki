@@ -104,27 +104,29 @@ Lastly, scroll down to the Platform section and select "Upload Filesystem Image"
 
 #### Changing device ID
 
-By default, your Meatloaf is set to device ID #8, just like the good-old Commodore disk drive. If you want to change the ID so you can use your Meatloaf in conjunction with other devices, you can change its ID in the main.cpp file, at approximately line 132:
+By default, your Meatloaf enables all virtual drive devices. Device IDs 8-15 are dedicated to virtual drives.
+This may conflict with other devices on the bus.  To fix this we need to disable the virtual drive IDs that are conflicting. We can use the "DISABLE" command.<br/>
+All system commands are issued to the Meatloaf device (aka system device) at ID #30 on the command channel.
 
+To disable ID #8 you would use the following command.
 ```
-// Add devices to bus
-       FileSystem *ptrfs = fnSDFAT.running() ? (FileSystem *)&fnSDFAT : (FileSystem *)&fsFlash;
-        iecPrinter::printer_type ptype = iecPrinter::printer_type::PRINTER_COMMODORE_MPS803; // temporary
-        Serial.printf("Creating a default printer using %s storage and type %d\r\n", ptrfs->typestring(), ptype);
-        iecPrinter *ptr = new iecPrinter(ptrfs, ptype);
-        fnPrinters.set_entry(0, ptr, ptype, Config.get_printer_port(0));
-        Serial.print("Printer "); IEC.addDevice(ptr, 4); // add as device #4 for now
-
-//        Serial.print("Disk "); IEC.addDevice(new iecDrive(), 8);
-        Serial.print("Disk "); IEC.addDevice(new iecDrive(), 9);
-        Serial.print("Network "); IEC.addDevice(new iecNetwork(), 16);
-        Serial.print("CPM "); IEC.addDevice(new iecCpm(), 20);
-        Serial.print("Voice "); IEC.addDevice(new iecVoice(), 21);
-        Serial.print("Meatloaf "); IEC.addDevice(new iecMeatloaf(), 30);
+OPEN1,30,15,"DISABLE:8":CLOSE1
 ```
-The above shows the config line for device #8 commented out and a new line added, setting the device ID to #9.
 
-If you change this setting, you will need to recompile and reupload your code to your ESP32 board.
+This setting is saved and when Meatloaf is reset it will remember that this device ID is disabled.
+You can disable multiple device IDs at the same time by separating them with a comma.
+```
+OPEN1,30,15,"DISABLE:8,9,13,15":CLOSE1
+```
+
+To enable a device ID you just use the "ENABLE" command the same way.
+```
+OPEN1,30,15,"ENABLE:8":CLOSE1
+
+or
+
+OPEN1,30,15,"ENABLE:8,10,11":CLOSE1
+```
 
 # You're Done!
 Now go check out ["Using Your Meatloaf"](https://github.com/idolpx/meatloaf/wiki/Using-Your-Meatloaf) to learn how consume your new Meatloaf.
