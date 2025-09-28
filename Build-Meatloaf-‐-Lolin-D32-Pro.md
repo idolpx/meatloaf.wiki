@@ -79,7 +79,7 @@ To create the firmware for the device, you'll need Visual Studio Code (free) htt
 
 Next clone this meatloaf-special repository:
 
-    https://github.com/idolpx/meatloaf-specialty
+    https://github.com/idolpx/meatloaf
 
 Install your SD card and connect your device to the computer using a microusb cable. The device should be recognized and will be correctly identified in the our computers device manager under COM / SERIAL devices. If it is not correctly identified, go to this page and install the device driver.  https://www.wemos.cc/en/latest/ch340_driver.html 
 In case the page is down, here are the drivers:
