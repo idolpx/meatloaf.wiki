@@ -110,7 +110,7 @@ https://www.thingiverse.com/thing:6405289
 ![PXL_20231229_004836659_small](assets/3dprintedcase.png)
 
 
-## Adding the Special Sauce
+## Adding the Special Sauce (Flashing Meatloaf)
 
 Install your SD card and connect your device to the computer using a USB cable. The device should be recognized automatically.
 * On Windows, the device will appear in the Device Manager under COM / SERIAL devices.
@@ -123,7 +123,10 @@ If it is not correctly identified, go to this page and install the device driver
   * Windows: [CH341SER_WIN_3.5.1.ZIP](https://github.com/idolpx/meatloaf/files/13930373/CH341SER_WIN_3.5.1.ZIP)
   * macOS: [CH341SER_MAC_1.5.ZIP](https://github.com/idolpx/meatloaf/files/13930376/CH341SER_MAC_1.5.ZIP)
 
-### Configuring
+Head over to "https://flash.meatloaf.cc" using a browser that supports WebSerial. (Chrome, Brave, Edge, Opera).
+Follow the instructions there to bake your Meatloaf and get it ready for use.
+
+### Compiling and flashing Meatloaf from source code
 
 A vital step is configuring the parameters in the `platform.ini` file. Follow the
 [Build and Installation](https://github.com/idolpx/meatloaf/tree/main?tab=readme-ov-file#build-and-installation) instructions.
