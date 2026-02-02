@@ -15,7 +15,7 @@ So lets get started.
 
 First, you need to build your device. You'll need an ESP32 dev board.
 
-The [build instructions](https://github.com/idolpx/meatloaf/wiki/Build-Meatloaf) include tips for selecting a board, and provides a link to dev boards that are known to work well.
+The [build instructions](https://github.com/idolpx/meatloaf/wiki/Build-Meatloaf) include tips for selecting a board. The instructions also provide a link to a list of dev boards that are known to work well.
 
 ## Consuming the Meatloaf
 Here you will find [everything your Meatloaf can do](https://github.com/idolpx/meatloaf/wiki/Using-Your-Meatloaf), and "when it wont do that".
