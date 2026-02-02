@@ -41,7 +41,7 @@ that a given board must be wired up.
   * Use `GPIO_NUM_NC` for pin you haven't connected
   * Make sure `FLASH_SIZE` and `PSRAM_SIZE` are correct
 
-These boards have been documented with pictures:
+These boards have (extra) board-specific instructions and pictures:
 * [Lolin D32 Pro](Build-Meatloaf-‐-Lolin-D32-Pro)
 * [Freenove ESP32-S3-WROOM-1](Build-Meatloaf-‐-Freenove-ESP32‐S3-WROOM‐1)
 
