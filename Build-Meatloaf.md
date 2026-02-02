@@ -43,7 +43,7 @@ that a given board must be wired up.
 
 These boards have been documented with pictures:
 * [Lolin D32 Pro](Build-Meatloaf-‐-Lolin-D32-Pro)
-* [Freenove ESP32-S3-WROOM-1](Build-Meatloaf-‐-Freenove-ESP32-S3-WROOM-1)
+* [Freenove ESP32-S3-WROOM-1](Build-Meatloaf-‐-Freenove-ESP32‐S3-WROOM‐1)
 
 
 Most DIN connectors have numbers next to the pins. Look for those first.
