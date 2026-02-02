@@ -61,10 +61,10 @@ PIN 5 DATA
 PIN 6 RESET</pre>
       </td>
       <td>
-        <img width="140" height="180" src="assets/iec.male.pinout.png">
+        <img width="140" height="180" alt="iec male pinout" src="https://github.com/user-attachments/assets/c8610949-fcc9-4564-a7d6-32926e47385a" />
       </td>
       <td>
-        <img width="147" height="180" src="assets/iec.male.plug.png">
+        <img width="147" height="180" alt="iec male plug" src="https://github.com/user-attachments/assets/81a8b409-1e42-40ad-931f-a7e3d8c6c9e1" />
       </td>
     </tr>
 </table>
