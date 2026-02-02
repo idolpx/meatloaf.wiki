@@ -26,4 +26,6 @@ To fix the issue you can either:
     back side of the board. While not shown in the example, adding a piece of (Kapton) tape
     would be a great way to protect the wire from being knocked loose while handling the board.
 
-<img width="825" height="515" src="assets/sdcard.cs.fix.x3.png">
+<img width="825" height="515" alt="sdcard cs fix x3" src="https://github.com/user-attachments/assets/31aa2d6a-0018-446f-825d-fa878b9e4552" />
+
+
