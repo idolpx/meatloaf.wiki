@@ -32,7 +32,7 @@ Most dev boards have plenty of general use GPIO pins available, which means ther
 that a given board must be wired up.
 
 * If you're using one of the already documented boards, see the default
-  [board-specific](https://github.com/idolpx/meatloaf/tree/main/include/pinmap) pin mapping
+  [board-specific pin mapping](https://github.com/idolpx/meatloaf/tree/main/include/pinmap)
   that is known to work
   * The `PIN_IEC_*` lines define the GPIO pins that you must connect to the DIN connector
 * If you're using a different board, or alternate configuration for a documented board, modify
