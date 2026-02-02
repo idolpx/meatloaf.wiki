@@ -1,27 +1,13 @@
-## Making A Meatloaf
+## Making a Meatloaf — Lolin D32 Pro
 
-Building your Meatloaf device using the Lolin D32 PRO ESP32 is very simple. You only need:
+To build a Meatloaf using a _Lolin D32 Pro_ board:
 
-* Lolin D32 Pro 2.0 board. It's available at Aliexpress for 10 USD https://www.aliexpress.us/item/2251832696801305.html (check Amazon first, it may be cheaper and would ship faster). This board is a WROVER (rather than WROOM) variant, with additional external RAM (PSRAM) to support the ESP32 chip. Bear this in mind if you use another type of ESP32 board as you may have application or performance issues without the extra RAM. If offered a choice, get a WROVER board with 16MB RAM; this will cater for future development and is not much more expensive than ones with less RAM.
+* Review the board-specific information below, then
+* Follow the general [Build Meatloaf](Build-Meatloaf) instructions
 
-* DIN-6 connector (DIN 45322) male IEC connector with hood
+## Ordering
 
-* Cat 5/6 network cable (no ends needed)
-
-* Micro USB power source (computer or adapter)
-
-* Fat formatted SD Card 
-
-* Optional: a device container
-
-## The Schematic
-
-The main ingredient this Meatloaf device is the LOLIN D32 PRO Board. Its features are:
-* ESP 32
-* An SD card slot
-* Bluetooth connectivity
-* WiFi
-* A TFT port!
+The Lolin D32 Pro 2.0 board is available at AliExpress for 10-15 USD from https://www.aliexpress.us/item/2251832696801305.html (check Amazon first, it may be cheaper and would ship faster). This board is a WROVER (rather than WROOM) variant, with additional external RAM (PSRAM) to support the ESP32 chip. Bear this in mind if you use another type of ESP32 board as you may have application or performance issues without the extra RAM. If offered a choice, get a WROVER board with 16MB RAM; this will cater for future development and is not much more expensive than ones with less RAM.
 
 ![d32_pro_v2 0 0_1_16x16](assets/lolind32pro.jpg)
 
@@ -34,99 +20,3 @@ The DIN connector shows the solder side. Most connectors have numbers on the pin
 Here is another view of the connector - this is looking into the pins from the outside:
 
 <img width="320" height="320" alt="image" src="https://github.com/user-attachments/assets/f9be2b11-3415-40c3-bf34-3a051d43a949" />
-
-**If you don't fancy doing any soldering, you can lash up a cable for your Meatloaf as follows - you'll need:**
-
-*NB: This assumes your ESP32 board has male header pins fitted. If not, darn, you will have to do some soldering!*
-
-* A Commodore serial interface cable (from your favourite supplier or auction site).
-* 6 female dupont patch cables, or tear off a strip of 6 wires from a ribbon cable with female dupont connectors. About 5-10cm in length. (suppliers as above).
-* A 6-way mains cable connector block (or 6 connectors cut from a strip of 10). (Your local hardware store or online).
-* A multimeter or an electrical continuity testing (LED) screwdriver to test the wiring.
-* Sidecutters or wire strippers or a sharp knife.
-
-*Instructions*
-* Cut your serial cable in half and remove about 10 cm of outside insulation to expose the inner wires. Keep the other half of the cable for future projects or modifications to your meatloaf.
-* Use your sidecutters, strippers etc. to expose about 5mm of bare conductor on each wire.
-* Use your multimeter or screwdriver to identify the correct wire for each plug connection shown in the above diagram and write down the numbers and colours. 
-* Screw each wire in numeric sequence (according to the commodore connector) to one of the positions on your mains cable block.
-* Cut the female connectors off one end of each of your dupont wires. You might want to leave the wire which will connect to the ESP32's ground connection a little longer than the others as it has further to go across the board.
-* Strip about 10mm of insulation from each wire and fold the bare strands in half so that they double over and provide a bit more resistance to breaking.
-* Screw these wires into your cable block - if you are lucky, you can sync colours with those from the serial cable. Use the serial cable numbering and colors you wrote down earlier to make sure you know how each dupont connector relates to the serial plug wiring.
-* Double check all your work and make any necessary wiring corrections.
-* Plug your dupont connectors onto your ESP32 board, referring to the wiring diagram above.
-* You are now setup with a Meatloaf ready to be programmed (if not already done) and plugged into the serial port on your computer.
-
-*If you have a soldering iron and some heat shrink sleeving, you can do away with the cable block and make a neater cable.*
-
-Another variant is to prepare the half-Commodore cable as above and attach a 6-way female dupont connector to the bare wire end, to match the order that the wires need to connect to the ESP32. This looks neat, but does need a crimp tool and crimp connectors. Also, be aware that the pins used on the ESP32 board may change so the connector is no longer wired to match.
-
-<img width="322" alt="Cable with dupont socket" src="assets/iec-pigtail.jpg">
-
-## 3D Print A Case (optional)
-
-To keep your Meatloaf device safe and cool, 3d print this case. 
-
-![PXL_20231229_004836659_small](assets/3dprintedcase.png)
-
-https://www.thingiverse.com/thing:6405289
-
-## Adding the Special Sauce
-
-To create the firmware for the device, you'll need Visual Studio Code (free) https://code.visualstudio.com/ and the Platform IO Plugin. You can add the plugin by searching for it after installing Visual Studio Code.
-
-![2024-01-13 23_05_47-PIO Home - meatloaf-specialty - Visual Studio Code](assets/pio1.png)
-
-Next clone this meatloaf-special repository:
-
-    https://github.com/idolpx/meatloaf
-
-Install your SD card and connect your device to the computer using a microusb cable. The device should be recognized and will be correctly identified in the our computers device manager under COM / SERIAL devices. If it is not correctly identified, go to this page and install the device driver.  https://www.wemos.cc/en/latest/ch340_driver.html 
-In case the page is down, here are the drivers:
-
-    Windows 
-[CH341SER_WIN_3.5 (1).ZIP](https://github.com/idolpx/meatloaf/files/13930373/CH341SER_WIN_3.5.1.ZIP)
-
-    Mac
-[CH341SER_MAC_1.5.ZIP](https://github.com/idolpx/meatloaf/files/13930376/CH341SER_MAC_1.5.ZIP)
-
-### Configuring
-A vital step is configuring the parameters in the platform.ini file. Find the **platformio.ini.sample** file and copy it to **platformio.ini**. This is the file we're going to edit properly address the device and to enable some other features. Make sure "environment = lolin-d32-pro" is uncommented. Next make sure "flash_size = 16mb" is uncommented. Uncommenting means the semi colon (;) is not in front of the option. Optionally, you can add your wifi_ssid and wifi_pass to the file. These can be changed using the Commodore "Open" command (see the operation page) and will be persisted on the device between boots. Open the file in your favorite text editor or within the visual studio code text editor. Make or verify any changes and save the file. Platform IO will then perform some actions to prepare for compilation.
-
-![2024-01-14 01_01_21-platformio ini sample - Notepad](assets/pio2.png)
-
-
-Now, simply open the device under the Platform IO plug-in and select Upload. It will then build and upload the firmware to the device. Depending on if you're on Windows or Linux, it will take some time. If all goes well, you'll see a success message and the firmware will be installed on the device.
-
-Lastly, scroll down to the Platform section and select "Upload Filesystem Image".
-
-![2024-01-14 00_09_04-PIO Home - meatloaf-specialty - Visual Studio Code](assets/pio3.png)
-
-#### Changing device ID
-
-By default, your Meatloaf enables all virtual drive devices. Device IDs 8-15 are dedicated to virtual drives.
-This may conflict with other devices on the bus.  To fix this we need to disable the virtual drive IDs that are conflicting. We can use the "DISABLE" command.<br/>
-All system commands are issued to the Meatloaf device (aka system device) at ID #30 on the command channel.
-
-To disable ID #8 you would use the following command.
-```
-OPEN1,30,15,"DISABLE:8":CLOSE1
-```
-
-This setting is saved and when Meatloaf is reset it will remember that this device ID is disabled.
-You can disable multiple device IDs at the same time by separating them with a comma.
-```
-OPEN1,30,15,"DISABLE:8,9,13,15":CLOSE1
-```
-
-To enable a device ID you just use the "ENABLE" command the same way.
-```
-OPEN1,30,15,"ENABLE:8":CLOSE1
-
-or
-
-OPEN1,30,15,"ENABLE:8,10,11":CLOSE1
-```
-
-# You're Done!
-Now go check out ["Using Your Meatloaf"](https://github.com/idolpx/meatloaf/wiki/Using-Your-Meatloaf) to learn how consume your new Meatloaf.
