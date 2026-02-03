@@ -66,6 +66,9 @@ PIN 6 RESET</pre>
       <td>
         <img width="147" height="180" alt="iec male plug" src="https://github.com/user-attachments/assets/81a8b409-1e42-40ad-931f-a7e3d8c6c9e1" />
       </td>
+      <td>
+        <img width="180" height="185" alt="iec pin numbers" src="https://github.com/user-attachments/assets/2db3fcd1-4210-4af4-ae62-7f7c93442e62" />
+      </td>
     </tr>
 </table>
 
