@@ -11,7 +11,7 @@ A modified version of Meatloaf is being used for the Commodore specific version 
 
 So lets get started.
 
-## Making a Meatloaf
+## Baking a Meatloaf
 
 First, you need to build your device. You'll need an ESP32 dev board.
 
