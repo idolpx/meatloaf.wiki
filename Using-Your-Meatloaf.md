@@ -124,14 +124,19 @@ Yes, you can connect to your meatloaf device using WEBDAV (Web-based Distributed
 
 Simply find the IP address assigned to your device after connecting to your network, then enter
 
-    http://<device ip address>/dav 
-    \\<device ip address>\dav (windows)
+    http://<device ip address> 
+    \\<device ip address> (windows)
 
 or
 
-    http://meatloaf.local/dav
-    \\meatloaf.local\dav  (windows)
+    http://meatloaf.local
+    \\meatloaf.local  (windows)
 
+or windows cmd prompt
+
+```
+net use M: http://<device ip address>
+``` 
 
 This will connect you to the SD card (yes, you need an SD installed) on the device. How cool is that.
 
