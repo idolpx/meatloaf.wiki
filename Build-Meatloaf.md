@@ -2,8 +2,9 @@
 
 Building your Meatloaf device very simple. You only need:
 
-* A supported microcontroller dev board, readily available from online sellers for 5-15 USD / EUR
-  * At a minimum, you'll want integrated Wi-Fi support, and plenty of Flash and PSRAM
+* A supported microcontroller dev board, readily available from online sellers for 5-15 USD / EUR.
+**The current recommended board uses an ESP32-S3-WROOM-1 module. It is a clone of the Freenove S3 and can be found for about  USD.**
+  * At a minimum, you'll want integrated Wi-Fi support, and minimum 16MB FLASH and 8MB PSRAM.
   * An integrated SD Card reader is preferably
   * An onboard TFT display connector, or board-mounted TFT display, will add more functionality
   * Any ESP32-S3 dev board should work, though you'll have the easiest time with one of the boards
